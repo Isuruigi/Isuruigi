@@ -66,9 +66,8 @@ Real-time sentiment orchestration and trading signal generation with sub-2s late
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| **LLM Fine-Tuning Framework** | Production-ready LoRA/QLoRA fine-tuning with automated retraining and deployment optimization. | `LoRA` `Transformers` |
-| **Physics-Informed Neural Nets**| Extreme weather prediction using PyTorch with meteorological constraints. | `PINNs` `PyTorch` |
-| **Automated MLOps Pipeline** | Infrastructure-as-code with intelligent alerting and containerized deployments. | `Kubernetes` `IaC` |
+| **LoRA Fine-Tuned LLM** | Production-ready LoRA fine-tuning of Llama-3.2 1B pushed to Hugging Face Hub. | `LoRA` `PyTorch` `Transformers` |
+| **Custom MCP Server**| Local Model Context Protocol bridging tool interacting directly with Claude Desktop. | `MCP` `Agentic AI` |
 
 <br>
 
