@@ -12,6 +12,8 @@
   <a href="https://medium.com/@isuruig" target="_blank">Medium</a>
 </p>
 
+<p>📍 <b>Colombo, Sri Lanka</b> &nbsp;|&nbsp; 🌐 <b>Remote Ready</b></p>
+
 </div>
 
 ---
@@ -100,22 +102,12 @@ Contributing to the AI/ML ecosystem: **LangChain** (multi-agent implementations,
 
 <br>
 
-## 💼 Open to Opportunities
-
-**Seeking remote AI/ML roles:** `LLM Engineering` • `Agentic Systems` • `RAG / GraphRAG` • `MLOps Infrastructure` • `Production ML Pipelines`
-
-If you're building AI that has to work when it matters, [let's talk](mailto:isuruigic@gmail.com).
-
-📍 **Colombo, Sri Lanka** | 🌐 **Remote Ready**
-
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Isuruigi?style=for-the-badge&color=ff4757&labelColor=1a1b27" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/Isuruigi?style=for-the-badge&color=ff4757&labelColor=1a1b27" alt="GitHub stars" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Isuruigi&show_icons=true&theme=radical&hide_border=true" alt="Isuru's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=Isuruigi&theme=radical&hide_border=true" alt="Isuru's GitHub Streak" />
-</p>
+<img src="https://img.shields.io/github/followers/Isuruigi?style=for-the-badge&label=FOLLOWERS&color=ff4757&labelColor=1a1b27" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/Isuruigi?style=for-the-badge&label=STARS&color=ff4757&labelColor=1a1b27" alt="GitHub stars" />
+<img src="https://img.shields.io/badge/OPEN%20SOURCE-CONTRIBUTOR-ff4757?style=for-the-badge&labelColor=1a1b27" alt="Open source contributor" />
+
+</div>
