@@ -36,10 +36,6 @@ A full-duplex voice AI agent on FastAPI with GPT-4o and Deepgram, designed for l
 A research agent built with LangGraph, combining Tavily search and ChromaDB retrieval for automated fact-checking and technical report generation, with source citations on every claim.
 > `LangGraph` `Tavily` `ChromaDB` `FastAPI` `Multi-Agent`
 
-### ⚙️ Production AI Automation Workflows (n8n)
-Workflows in n8n that orchestrate LLMs with real-world tools and human-in-the-loop checkpoints. A multi-channel payment verification system (WhatsApp intake → document processing → bank reconciliation → Slack confirmation), plus a Meta Ads AI agent for campaign decisioning.
-> `n8n` `LangChain` `WhatsApp API` `Slack API` `Meta Ads API`
-
 ### 🛡️ [Cost-Aware Fraud Detection Pipeline](https://github.com/Isuruigi/fraud-detection-system)
 A fraud detection pipeline that bakes business cost directly into the loss function, so the model optimizes what the business actually pays for rather than raw accuracy. MLflow tracking, automated evaluation, 92% test coverage.
 > `XGBoost` `MLflow` `Cost-Aware ML` `CI/CD`
@@ -47,10 +43,6 @@ A fraud detection pipeline that bakes business cost directly into the loss funct
 ### 📈 [ML Monitoring & Drift Detection Pipeline](https://github.com/Isuruigi/ml-monitoring-system)
 End-to-end monitoring covering drift detection, retraining triggers, and observability. This is the part that decides whether a deployed model stays trustworthy six months in.
 > `Drift Detection` `Retraining Triggers` `AIOps` `Docker`
-
-### 🎓 ITM Exam Portal *(live in production)*
-A full-stack exam management platform built for my faculty cohort at University of Colombo. Currently live and in active use for exam scheduling, submission, and result management.
-> `Next.js` `TypeScript` `PostgreSQL` `FastAPI` `Docker`
 
 <br>
 
